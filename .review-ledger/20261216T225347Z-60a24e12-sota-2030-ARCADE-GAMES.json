@@ -1,0 +1,32 @@
+{
+ "ts": "2026-12-16T22:53:47Z",
+ "skill": "sota-2030",
+ "session": "60a24e12-22be-4f8b-8ce7-2509d36fe731",
+ "verdict": "findings-open",
+ "findings_open": 1,
+ "report": "/home/fschmutz/.cache/claude-scratch/r672-branches-ezcdx1lo/A/_patches/ARCADE-GAMES-review.md",
+ "reason": "",
+ "fallback": false,
+ "repos": [
+  {
+   "repo": "ARCADE-GAMES",
+   "remote": "git@github.com:fschmutz/ARCADE-GAMES.git",
+   "from": "20f6d6014d5262a8fefcb3b20d615ddec389c385",
+   "to": "ac4110b870c68c1457f5e6e65ab7a408e4d1a34c",
+   "commits": [
+    {
+     "sha": "d21fd9dbbcd16d6c3c948db5d771a7be4fc4dbd1",
+     "patch_id": "eb8fd3354a3e591bdb9b598b9814b44b66f73243"
+    },
+    {
+     "sha": "62a42a391128d764f77a140edd0c4a9f8cc9fe8b",
+     "patch_id": "ed26cb7d3a78f742d7282020e630afa34c9d12e0"
+    },
+    {
+     "sha": "ac4110b870c68c1457f5e6e65ab7a408e4d1a34c",
+     "patch_id": "c3ae1c6d8b40b6e882b7f39fd2663b208c19842a"
+    }
+   ]
+  }
+ ]
+}
