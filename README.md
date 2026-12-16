@@ -86,7 +86,7 @@ A green `main` deploys `site/` to GitHub Pages, then smoke-tests every sitemap U
 
 ## Develop
 
-Requires Node 24 or newer and Google Chrome.
+Requires Node 26 or newer and Google Chrome.
 
 ```bash
 npm ci

@@ -47,6 +47,6 @@ updates:
       dev-tooling:
         patterns: ['*']
     ignore:
-      # Mirrors the hold in .dependency-holds.json: types follow the Node LTS in .node-version.
+      # Types follow the Node LTS in .node-version: a new major lands with the runtime, never alone.
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
