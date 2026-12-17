@@ -8,7 +8,7 @@ pack expects.
 
 ## 1. Run the games
 
-Requires Node 24 or newer and Google Chrome (Playwright drives the system
+Requires Node 26 or newer and Google Chrome (Playwright drives the system
 Chrome; only WebKit is downloaded).
 
 ```bash

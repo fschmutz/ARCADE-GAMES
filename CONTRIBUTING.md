@@ -16,7 +16,7 @@ npm run check      # everything CI runs, except the WebKit matrix
 npx playwright install webkit && npx playwright test   # full device matrix
 ```
 
-Requires Node 24 or newer and Google Chrome.
+Requires Node 26 or newer and Google Chrome.
 
 ## Ground rules
 
