@@ -1,0 +1,28 @@
+{
+ "ts": "2026-12-22T20:36:28Z",
+ "skill": "sota-2030",
+ "session": "95e985e5-248e-46f7-8d6b-e9ca62fa1e6c",
+ "verdict": "clean",
+ "findings_open": 0,
+ "report": "version bumps only: @playwright/test 1.66.1, oxlint 1.99.0, typescript 7.1.2, upload-pages-artifact v5.0.1; inline review; check-latest current, full gate green on 54e7f42",
+ "reason": "",
+ "fallback": false,
+ "repos": [
+  {
+   "repo": "ARCADE-GAMES",
+   "remote": "git@github.com:fschmutz/ARCADE-GAMES.git",
+   "from": "469a81cf774c49135c261a231d267fcb95d5befd",
+   "to": "54e7f42a8b3b13a89a3fa436b308bd973c09889e",
+   "commits": [
+    {
+     "sha": "16b60feaf11905614165f2efbaf284b1dd71affc",
+     "patch_id": "4267d291eab43afb6589406576ea90051645acaf"
+    },
+    {
+     "sha": "54e7f42a8b3b13a89a3fa436b308bd973c09889e",
+     "patch_id": "7dfccfd2e1ee5c2eef057504422dfa9afee8fc1d"
+    }
+   ]
+  }
+ ]
+}
