@@ -8,7 +8,7 @@ The [wiki](https://github.com/fschmutz/ARCADE-GAMES/wiki) is the source
 of truth for how this repository works.
 [Getting Started](https://github.com/fschmutz/ARCADE-GAMES/wiki/Getting-Started)
 covers running the games locally and the repository setup, including the
-non-obvious steps — the two manual steps the wiki sync needs, and why a ruleset
+non-obvious steps — the manual steps the wiki sync needs, and why a ruleset
 does not apply itself.
 
 ## 2. Search the issues

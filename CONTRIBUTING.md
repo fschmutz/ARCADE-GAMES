@@ -130,7 +130,9 @@ image there is referenced from the README or a wiki page.
 
 `wiki/` is the single source of truth for the GitHub wiki. Edit pages there,
 review them in a pull request, and CI mirrors them on merge
-(`.github/workflows/wiki.yml` → `scripts/wiki-sync.sh`).
+(`.github/workflows/wiki.yml` → `scripts/wiki-sync.sh`). That workflow is the
+only publisher: the script refuses to run outside GitHub Actions. To publish
+without a new push, run the workflow by hand (Actions → `wiki` → _Run workflow_).
 
 **Do not edit pages through the GitHub wiki UI** — the sync overwrites them.
 
