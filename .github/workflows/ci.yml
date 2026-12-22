@@ -228,8 +228,10 @@ jobs:
           scripts/check-screenshots.sh
           scripts/check-doc-surface.sh
           scripts/attribution-guard.sh
+          scripts/tests/lib.sh
           scripts/tests/attribution-guard-test.sh
           scripts/tests/check-doc-surface-test.sh
+          scripts/tests/wiki-sync-test.sh
           .github/attribution-allow.txt
           .github/CODEOWNERS
           .github/dependabot.yml
@@ -325,6 +327,9 @@ jobs:
 
       - name: The doc-surface check holds against its cases
         run: ./scripts/tests/check-doc-surface-test.sh
+
+      - name: The wiki sync publishes only what is committed
+        run: ./scripts/tests/wiki-sync-test.sh
 
       # Bundle C. A tag is mutable: `v7` moves, and a compromised release moves
       # it onto the runner holding this repository's token. Dependabot bumps the
