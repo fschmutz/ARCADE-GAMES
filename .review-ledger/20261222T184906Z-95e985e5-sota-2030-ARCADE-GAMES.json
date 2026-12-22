@@ -1,0 +1,28 @@
+{
+ "ts": "2026-12-22T18:49:06Z",
+ "skill": "sota-2030",
+ "session": "95e985e5-248e-46f7-8d6b-e9ca62fa1e6c",
+ "verdict": "clean",
+ "findings_open": 0,
+ "report": "wiki-sync.sh and wiki.yml byte-identical to GITHUB-TEMPLATE 9354d95; template records 20261218T134651Z-53d44178, 20261218T142021Z-53d44178, 20261218T142022Z-53d44178 cover c1ae94f to 1cf79ad; template 2befd24 9f5f672 d50d80c 2c4eb3b e07c680 had no record and were read inline",
+ "reason": "",
+ "fallback": false,
+ "repos": [
+  {
+   "repo": "ARCADE-GAMES",
+   "remote": "git@github.com:fschmutz/ARCADE-GAMES.git",
+   "from": "cd975b53fe22f3afc3a27075ca8f7de6bbfde2c6",
+   "to": "c3ac692de786c431d8ed69dc13e46fb62c5d2328",
+   "commits": [
+    {
+     "sha": "b0882d79d9a2b3c839f28d6d7b9469282a421fab",
+     "patch_id": "5e1896ef40fb5131efde42db4f04bd89b51dd9b1"
+    },
+    {
+     "sha": "c3ac692de786c431d8ed69dc13e46fb62c5d2328",
+     "patch_id": "474d30a4038b5fd486128bb3d431b4f5f8f62b01"
+    }
+   ]
+  }
+ ]
+}
