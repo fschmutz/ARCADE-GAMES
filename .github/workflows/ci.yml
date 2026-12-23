@@ -328,7 +328,7 @@ jobs:
       - name: The doc-surface check holds against its cases
         run: ./scripts/tests/check-doc-surface-test.sh
 
-      - name: The wiki sync publishes only what is committed
+      - name: The wiki sync publishes only what is committed, and warns when it does not publish
         run: ./scripts/tests/wiki-sync-test.sh
 
       # Bundle C. A tag is mutable: `v7` moves, and a compromised release moves
