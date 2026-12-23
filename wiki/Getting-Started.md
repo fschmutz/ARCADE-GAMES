@@ -100,10 +100,11 @@ request, so fix anything the plan prints as `UNKNOWN` before applying.
 
 The wiki repository already exists. The sync runs only while the repository
 variable `WIKI_SYNC` is `true` (`gh variable set WIKI_SYNC --body true`);
-without it the job is skipped and nothing is published. Then every push to
-`main` that touches `wiki/` publishes it. Run it by hand (Actions → `wiki` →
-_Run workflow_ on `main`) whenever a push was skipped: the paths filter needs a
-before/after comparison, and a force push has none.
+without it nothing is published, and each run on `main` carries a warning
+naming the variable. With it, every push to `main` that touches `wiki/`
+publishes it. Run it by hand (Actions → `wiki` → _Run workflow_ on `main`)
+whenever a push was skipped: the paths filter needs a before/after comparison,
+and a force push has none.
 
 If a run fails with a 403 while pushing, Wikis have been turned off again, or
 the job lost `permissions: contents: write`.

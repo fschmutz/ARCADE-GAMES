@@ -33,9 +33,9 @@ this repository adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 ### Changed
 
 - `scripts/wiki-sync.sh` and `.github/workflows/wiki.yml` follow the template at
-  `9354d95`: only the workflow publishes the wiki, from the committed `wiki/`,
-  and only while the repository variable `WIKI_SYNC` is `true`. CI runs
-  `scripts/tests/wiki-sync-test.sh`.
+  `6e707a9`: only the workflow publishes the wiki, from the committed `wiki/`,
+  and only while the repository variable `WIKI_SYNC` is `true`; without it, a
+  run on `main` leaves a warning. CI runs `scripts/tests/wiki-sync-test.sh`.
 - `scripts/attribution-guard.sh` and its tests follow the template's current
   revision: commit records split on the unit separator, a failed title and body
   re-read is an error, and the test cases run without the runner's context.

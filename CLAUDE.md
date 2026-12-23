@@ -58,8 +58,8 @@ system Chrome in Playwright, the required checks) are in `AGENTS.md` §11.
 - **`wiki/` is mirrored, not merged.** `scripts/wiki-sync.sh` (via `wiki.yml` on
   push to `main`) makes the GitHub wiki match `wiki/` exactly, overwriting UI
   edits and deleting pages removed here. The script refuses to run outside the
-  workflow, and the workflow is skipped unless the repository variable
-  `WIKI_SYNC` is `true`.
+  workflow, and the workflow publishes only while the repository variable
+  `WIKI_SYNC` is `true`; without it, a run on `main` leaves a warning.
 
 `scripts/apply-ruleset.sh` defaults to a plan; `--apply` changes live branch
 protection and is the owner's step, never CI's and never yours unprompted.
@@ -74,7 +74,7 @@ scripts/check-doc-surface.sh                # the one-doc-surface rule on its ow
 scripts/check-repo-settings.sh              # the live GitHub settings: About, features, merge, ruleset
 scripts/tests/attribution-guard-test.sh     # the attribution guard, against its fixtures
 scripts/tests/check-doc-surface-test.sh     # the doc-surface check, per link not per line
-scripts/tests/wiki-sync-test.sh             # the wiki sync refuses outside CI, publishes HEAD, refuses uncommitted wiki/
+scripts/tests/wiki-sync-test.sh             # the wiki sync refuses outside CI, publishes HEAD, refuses uncommitted wiki/; wiki.yml warns when it does not publish
 scripts/apply-ruleset.sh                    # the ruleset plan: every required check must print ok
 
 # CI-only checks, reproduced locally
